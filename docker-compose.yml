@@ -1,0 +1,10 @@
+services:
+
+  php:
+    build: .
+    container_name: code-experts-php
+    ports:
+      - "8001:80"
+    volumes:
+      - .:/var/www/html
+    restart: unless-stopped
